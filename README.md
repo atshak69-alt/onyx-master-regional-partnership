@@ -68,47 +68,51 @@
 
 ### Book & Software
 
-<details open>
-<summary><b>📷 Image 1 of 5 — click to expand</b></summary>
-<br/>
 <div align="center">
-<a href="https://postimg.cc/5jVggy7S"><img src="https://i.postimg.cc/5jVggy7S/Screenshot-20261208-170024-Chrome.jpg" width="70%" alt="Screenshot 1"/></a>
-</div>
+
+<details id="slide-1" open>
+<summary><b>📷 Slide 1 of 5 — click to open</b></summary>
+<br/>
+<a href="./Screenshot_20261208_170024_Chrome.jpg"><img src="./Screenshot_20261208_170024_Chrome.jpg" width="70%" alt="Screenshot 1"/></a>
+<br/><br/>
+<b>◀ (start)</b> &nbsp;│&nbsp; <b>1 / 5</b> &nbsp;│&nbsp; <a href="#slide-2"><b>Next ▶</b></a>
 </details>
 
-<details>
-<summary><b>📷 Image 2 of 5 — click to expand</b></summary>
+<details id="slide-2">
+<summary><b>📷 Slide 2 of 5 — click to open</b></summary>
 <br/>
-<div align="center">
-<a href="https://postimg.cc/14rHjS2g"><img src="https://i.postimg.cc/14rHjS2g/Screenshot-20261208-170637-One-Drive.jpg" width="70%" alt="Screenshot 2"/></a>
-</div>
+<a href="./Screenshot_20261208_170637_OneDrive.jpg"><img src="./Screenshot_20261208_170637_OneDrive.jpg" width="70%" alt="Screenshot 2"/></a>
+<br/><br/>
+<a href="#slide-1"><b>◀ Prev</b></a> &nbsp;│&nbsp; <b>2 / 5</b> &nbsp;│&nbsp; <a href="#slide-3"><b>Next ▶</b></a>
 </details>
 
-<details>
-<summary><b>📷 Image 3 of 5 — click to expand</b></summary>
+<details id="slide-3">
+<summary><b>📷 Slide 3 of 5 — click to open</b></summary>
 <br/>
-<div align="center">
-<a href="https://postimg.cc/NLcDDFJ6"><img src="https://i.postimg.cc/NLcDDFJ6/Screenshot-20261208-170650-One-Drive.jpg" width="70%" alt="Screenshot 3"/></a>
-</div>
+<a href="./Screenshot_20261208_170650_OneDrive.jpg"><img src="./Screenshot_20261208_170650_OneDrive.jpg" width="70%" alt="Screenshot 3"/></a>
+<br/><br/>
+<a href="#slide-2"><b>◀ Prev</b></a> &nbsp;│&nbsp; <b>3 / 5</b> &nbsp;│&nbsp; <a href="#slide-4"><b>Next ▶</b></a>
 </details>
 
-<details>
-<summary><b>📷 Image 4 of 5 — click to expand</b></summary>
+<details id="slide-4">
+<summary><b>📷 Slide 4 of 5 — click to open</b></summary>
 <br/>
-<div align="center">
-<a href="https://postimg.cc/Z0SHHn7N"><img src="https://i.postimg.cc/Z0SHHn7N/Screenshot-20261208-170822-One-Drive.jpg" width="70%" alt="Screenshot 4"/></a>
-</div>
+<a href="./Screenshot_20261208_170836_OneDrive.jpg"><img src="./Screenshot_20261208_170836_OneDrive.jpg" width="70%" alt="Screenshot 4"/></a>
+<br/><br/>
+<a href="#slide-3"><b>◀ Prev</b></a> &nbsp;│&nbsp; <b>4 / 5</b> &nbsp;│&nbsp; <a href="#slide-5"><b>Next ▶</b></a>
 </details>
 
-<details>
-<summary><b>📷 Image 5 of 5 — click to expand</b></summary>
+<details id="slide-5">
+<summary><b>📷 Slide 5 of 5 — click to open</b></summary>
 <br/>
-<div align="center">
-<a href="https://postimg.cc/DmT660jv"><img src="https://i.postimg.cc/DmT660jv/Screenshot-20261208-170836-One-Drive.jpg" width="70%" alt="Screenshot 5"/></a>
-</div>
+<a href="./Screenshot_20261208_170822_OneDrive.jpg"><img src="./Screenshot_20261208_170822_OneDrive.jpg" width="70%" alt="Screenshot 5"/></a>
+<br/><br/>
+<a href="#slide-4"><b>◀ Prev</b></a> &nbsp;│&nbsp; <b>5 / 5</b> &nbsp;│&nbsp; <b>(end) ▶</b>
 </details>
 
-> *Pre-launch development previews — click each tab to view the image.*
+</div>
+
+> *Pre-launch development previews — click each slide header to open, use ◀ / ▶ to navigate.*
 
 ## 1. About ONYX MASTER
 
