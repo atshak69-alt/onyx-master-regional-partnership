@@ -64,6 +64,52 @@
 
 ---
 
+## 📸 Product Showcase
+
+### Book & Software
+
+<details open>
+<summary><b>📷 Image 1 of 5 — click to expand</b></summary>
+<br/>
+<div align="center">
+<a href="https://postimg.cc/5jVggy7S"><img src="https://i.postimg.cc/5jVggy7S/Screenshot-20261208-170024-Chrome.jpg" width="70%" alt="Screenshot 1"/></a>
+</div>
+</details>
+
+<details>
+<summary><b>📷 Image 2 of 5 — click to expand</b></summary>
+<br/>
+<div align="center">
+<a href="https://postimg.cc/14rHjS2g"><img src="https://i.postimg.cc/14rHjS2g/Screenshot-20261208-170637-One-Drive.jpg" width="70%" alt="Screenshot 2"/></a>
+</div>
+</details>
+
+<details>
+<summary><b>📷 Image 3 of 5 — click to expand</b></summary>
+<br/>
+<div align="center">
+<a href="https://postimg.cc/NLcDDFJ6"><img src="https://i.postimg.cc/NLcDDFJ6/Screenshot-20261208-170650-One-Drive.jpg" width="70%" alt="Screenshot 3"/></a>
+</div>
+</details>
+
+<details>
+<summary><b>📷 Image 4 of 5 — click to expand</b></summary>
+<br/>
+<div align="center">
+<a href="https://postimg.cc/Z0SHHn7N"><img src="https://i.postimg.cc/Z0SHHn7N/Screenshot-20261208-170822-One-Drive.jpg" width="70%" alt="Screenshot 4"/></a>
+</div>
+</details>
+
+<details>
+<summary><b>📷 Image 5 of 5 — click to expand</b></summary>
+<br/>
+<div align="center">
+<a href="https://postimg.cc/DmT660jv"><img src="https://i.postimg.cc/DmT660jv/Screenshot-20261208-170836-One-Drive.jpg" width="70%" alt="Screenshot 5"/></a>
+</div>
+</details>
+
+> *Pre-launch development previews — click each tab to view the image.*
+
 ## 1. About ONYX MASTER
 
 > **ETK ONYX MASTER** is a comprehensive digital education ecosystem developed by **ETK Software**.
