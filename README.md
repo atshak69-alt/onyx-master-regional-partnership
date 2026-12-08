@@ -1,21 +1,19 @@
 
 <div align="center">
 
-# 🐉 ONYX MASTER
+# 🌑 ETK ONYX MASTER
 
-### THE REGIONAL DIGITAL EDUCATION PARTNERSHIP PROGRAM
+### A Unified Digital Education, Learning & Educational Business Ecosystem
 
-**Build. Educate. Expand. Lead Your Market.**
+*Learn. Teach. Build. Grow.*
 
-An opportunity to establish and lead an exclusive regional digital education business — powered by ETK Software's technology and educational publishing ecosystem.
+**One ecosystem connecting learners, educators, institutions, and educational businesses.**
 
-[Explore the Opportunity](#-the-opportunity) · [Platform](#-the-onyx-master-ecosystem) · [Business Model](#-partnership--revenue-model) · [Become a Partner](#-how-to-become-a-partner)
+<br/>
 
----
-
-**SEEKING FOUNDING REGIONAL PARTNERS**
-
-Russian-Speaking Market · Educational Institutions · Publishers · EdTech Companies
+[![Status](https://img.shields.io/badge/Project-Pre--Launch_Development-blueviolet?style=for-the-badge)](https://github.com/etksoftware)
+[![Category](https://img.shields.io/badge/Category-Education_%26_EdTech-gold?style=for-the-badge)](https://github.com/etksoftware)
+[![Developer](https://img.shields.io/badge/Developed_by-ETK_Software-black?style=for-the-badge)](https://github.com/etksoftware)
 
 </div>
 
@@ -23,694 +21,870 @@ Russian-Speaking Market · Educational Institutions · Publishers · EdTech Comp
 
 ## 📑 Table of Contents
 
-1. [The Opportunity](#-the-opportunity)
-2. [About ONYX MASTER](#-the-onyx-master-ecosystem)
-3. [Educational Programs & Publishing](#-educational-programs--publishing)
-4. [Platform Capabilities](#-platform-capabilities)
-5. [Free, Pro & Paid Content Model](#-free-pro--paid-content-model)
-6. [The Exclusive Regional Partnership](#-the-exclusive-regional-partnership)
-7. [Your Regional Education Business](#-build-your-own-education-business)
-8. [Partnership & Revenue Model](#-partnership--revenue-model)
-9. [Investment & Market Development](#-investment--market-development)
-10. [Roles & Responsibilities](#-roles--responsibilities)
-11. [Intellectual Property & Ownership](#-intellectual-property--ownership)
-12. [Development Status & Technology](#-development-status--technology)
-13. [Why ETK Software?](#-why-etk-software)
-14. [How to Become a Partner](#-how-to-become-a-partner)
-15. [Frequently Asked Questions](#-frequently-asked-questions)
-16. [Contact & Partnership Inquiry](#-contact--partnership-inquiry)
+<details open>
+<summary><b>Click to expand / collapse</b></summary>
+
+**🎓 Learning Ecosystem**
+- [About ONYX MASTER](#1-about-onyx-master)
+- [Product Vision](#2-product-vision)
+- [Platform Development Status](#3-platform-development-status)
+- [Digital Library & E-Book System](#4-digital-library--ebook-system)
+- [Multimedia Learning](#5-multimedia-learning)
+- [Student Dashboard](#6-student-dashboard)
+- [Learning Management System](#7-learning-management-system-lms)
+- [Educational Community](#8-educational-community)
+- [Practice, Assignments & Assessment](#9-practice-assignments--assessment)
+- [Certification System](#10-certification-system)
+- [Knowledge Map](#11-knowledge-map)
+- [Adaptive Learning](#12-adaptive-learning)
+- [Smart Subtitles & Translation](#13-smart-subtitles--translation)
+- [Project-Based Learning](#14-project-based-learning)
+
+**🏢 Education Business Ecosystem**
+- [Educational Marketplace](#15-educational-marketplace)
+- [ONYX INSTITUTE – Education Management System](#16-onyx-institute--education-management-system)
+- [Free & Pro Models](#17-free--pro-models)
+- [Supported Educational Fields](#18-supported-educational-fields)
+- [Internationalization & Localization](#19-internationalization--localization)
+- [Platform Availability](#20-platform-availability)
+
+**💼 Business & Partnership**
+- [Business & Revenue Models](#21-business--revenue-models)
+- [Regional Partnership Opportunity](#22-regional-partnership-opportunity)
+- [Partnership Revenue Sharing](#23-partnership-revenue-sharing)
+- [Roles & Responsibilities](#24-roles--responsibilities)
+- [Intellectual Property & Technology](#25-intellectual-property--technology)
+- [Partnership Development Process](#26-partnership-development-process)
+
+**🏢 Developer & Contact**
+- [About ETK Software](#27-about-etk-software)
+- [Contact & Cooperation](#28-contact--cooperation)
+
+</details>
 
 ---
 
-# 🌍 The Opportunity
+## 1. About ONYX MASTER
 
-## Become the Exclusive ONYX MASTER Education Partner in Your Region
+> **ETK ONYX MASTER** is a comprehensive digital education ecosystem developed by **ETK Software**.
 
-What if you could build and lead a regional digital education business without having to develop the educational platform, create its core technology, or produce its original educational publishing system yourself?
+It is designed to bring together the entire educational process in one integrated environment:
 
-That is the opportunity behind ONYX MASTER.
+| 👥 Audience | 🎯 Role |
+|:---|:---|
+| Students & Independent Learners | Learn, practice, and grow |
+| Teachers & Instructors | Create and deliver courses |
+| Educational Content Creators | Publish learning materials |
+| Private & Online Academies | Manage their educational business |
+| Training Centers & Institutions | Operate institutional education |
+| Educational Publishers | Distribute books & resources |
+| Digital Learning Businesses | Build scalable education products |
 
-ETK Software is looking for an established educational institution, publisher, EdTech company, or business operator to become the **Founding Regional Partner** of ONYX MASTER in the Russian-speaking market.
+> ONYX MASTER is **not simply an online course platform** or an e-book reader. Its broader vision is to combine **learning management, digital publishing, multimedia education, assessment, certification, educational commerce, and institutional management** within one ecosystem.
 
-This is not simply a software reseller arrangement.
-
-The selected partner will have the opportunity to develop and manage an exclusive regional education ecosystem, combining:
-
-- Educational book publishing and distribution.
-- Digital learning and online education.
-- Independent instructors and educational institutions.
-- Recorded courses and live online classes.
-- Regional marketing and commercial operations.
-- Multiple independent revenue streams.
-
-ETK Software provides the technology, original educational materials, localization, and technical infrastructure.
-
-The regional partner builds the local business, develops the market, introduces educational organizations, and creates a sustainable regional education network.
-
-> **Our objective: One technology platform, a growing educational library, and dedicated regional partners who lead their own markets.**
+The platform is designed to support virtually every educational discipline — from **programming, languages, and digital design** to **sciences, engineering, vocational training, creative arts, and practical professional skills**.
 
 ---
 
-# 🎓 The ONYX MASTER Ecosystem
+## 2. Product Vision
 
-ONYX MASTER is a multilingual digital education ecosystem developed by ETK Software.
+ONYX MASTER is built around **three interconnected pillars**:
 
-It is designed to bring educational content, books, instructors, students, institutions, and digital learning services together through one integrated platform.
+| 🏛️ Pillar | 💡 Purpose |
+|:---|:---|
+| **Learning** | Help individuals study, practice, develop skills, and demonstrate their knowledge. |
+| **Education Business** | Give teachers and institutions tools to organize, deliver, and manage educational services. |
+| **Educational Commerce** | Connect learners, publishers, instructors, and institutions through a shared marketplace. |
 
-Unlike educational products dedicated to a single subject, ONYX MASTER is designed for multiple educational disciplines.
+Our long-term vision is to create an environment where:
 
-### Our educational scope includes:
+- 🎓 **Students** can learn, practice, complete projects, and earn certificates.
+- 👨‍🏫 **Teachers** can turn their knowledge into educational products and paid courses.
+- 🏫 **Educational institutions** can manage their students, instructors, classes, and finances.
+- 📚 **Publishers** can distribute educational books and learning materials.
+- 🌍 **Regional partners** can establish and operate localized education businesses.
 
-| Education Category | Examples |
-|---|---|
-| 3D & Digital Production | Blender, 3D Modeling, Digital Design |
-| Graphic Design | Adobe Photoshop, Digital Graphics |
-| Programming | Python, C#, JavaScript |
+> **One platform. Multiple user groups. A connected ecosystem for the future of digital education.**
+
+---
+
+## 3. Platform Development Status
+
+> [!IMPORTANT]
+> **Development Status & Feature Roadmap**
+>
+> ONYX MASTER is currently in **pre-launch development**. The features described in this README represent the overall product vision, selected product scope, and planned development roadmap. **Not all listed capabilities are available in the initial release.**
+
+The platform will be developed and expanded progressively across multiple development phases and future releases.
+
+**What this means:**
+
+- The first releases will contain a selected set of **core capabilities**.
+- Advanced learning, marketplace, and institutional management features will be introduced **progressively**.
+- Some complex systems will require additional development and infrastructure.
+- Feature availability and release timing may vary according to **development priorities and regional requirements**.
+
+> [!NOTE]
+> A video demonstration showcasing the platform's interface and capabilities is available for **qualified partnership candidates** after the initial educational content review and confirmation of mutual interest.
+
+We are looking for **founding regional partners** who want to participate in **beta testing, localization, and market development** ahead of the official launch.
+
+---
+
+# 📚 Learning Ecosystem
+
+## 4. Digital Library & E-Book System
+
+ONYX MASTER includes a **digital publishing and reading environment** for educational books and learning materials.
+
+### ✨ Core Capabilities
+
+- Integrated digital library
+- In-app e-book reader
+- Subject-based book categorization
+- Free and paid educational publications
+- Ad-supported access to selected books
+- Paid book distribution
+- Dedicated educational book collections
+- Connection between books, courses, and related videos
+- Multilingual book development
+- Automatic book translation capabilities
+- Interactive educational content expansion
+- Centralized resource management
+
+### 📖 Educational Publishing Program
+
+The initial publishing program includes a collection of **five educational volumes**, with additional subjects and publications planned.
+
+| Subject Area | Topic |
+|:---|:---|
+| 🎨 3D & Design | Blender and 3D Design |
+| 🖼️ Digital Graphics | Adobe Photoshop and Digital Graphics |
+| 🐍 Programming | Python Programming |
+| ⚙️ Programming | C# Programming |
+| 🌐 Web | JavaScript |
+| 🌐 Web | WordPress Website Development |
+| 🌐 Web | HTML and CSS |
+
+Further publications are planned across **technical, scientific, creative, and professional disciplines**.
+
+---
+
+## 5. Multimedia Learning
+
+The multimedia learning environment is designed to connect **written educational materials** with **practical and visual learning resources**.
+
+### ✨ Planned Capabilities
+
+- In-app educational video playback
+- YouTube educational content integration
+- Free educational video content
+- Dedicated recorded courses
+- Subject and difficulty-level categorization
+- Beginner-to-advanced learning sequences
+- Connections between videos and related books
+- Practical and theoretical learning materials
+- Multilingual educational content
+- Automatic saving of the last viewing position
+- Resume learning from the previous session
+
+---
+
+## 6. Student Dashboard
+
+Each learner will have a **personal dashboard** for managing their educational activities.
+
+### ✨ Planned Capabilities
+
+- Personal student profile
+- Enrolled course overview
+- Individual course progress
+- Resume last viewed lesson
+- Recent learning activity
+- Daily and weekly study plans
+- Class, exam, and assignment calendar
+- Educational reminders
+- Pending assignments
+- Upcoming examinations
+- Earned certificates
+- Learning performance reports
+- Saved resources and favorites
+
+---
+
+## 7. Learning Management System (LMS)
+
+The personal learning management system helps students **organize and track** their learning activities.
+
+### ✨ Planned Capabilities
+
+- Automatic saving of reading and video positions
+- Bookmarks for pages and lessons
+- Personal study notes
+- Note categorization and management
+- Saved educational content
+- Learning activity history
+- Purchased course management
+- Personal learning resources
+- Offline access to permitted resources
+- Cross-device data synchronization
+- Learning schedules and goals
+- Personal study activity management
+
+---
+
+## 8. Educational Community
+
+ONYX MASTER aims to create a **connected educational community** for learners, instructors, and professionals.
+
+### ✨ Planned Capabilities
+
+- Student social profiles
+- Following instructors and other students
+- Educational and study groups
+- Discussion forums
+- Questions and answers under lessons
+- Educational posts and publications
+- Sharing projects and achievements
+- Comments and feedback
+- Likes and social interaction
+- Educational notifications
+- Communication between community members
+
+---
+
+## 9. Practice, Assignments & Assessment
+
+> Learning should involve **more than watching videos and reading books**. ONYX MASTER is designed to support **continuous evaluation and practical skill development**.
+
+### ✨ Planned Capabilities
+
+- Course-specific exercises
+- End-of-chapter exercises
+- Theoretical assignments
+- Practical assignments
+- Mid-course assessments
+- Final examinations
+- Timed examinations
+- Multiple-choice questions
+- Written and descriptive questions
+- Image-based and practical questions
+- Assignment file submissions
+- Instructor evaluation
+- Grading system
+- Correct-answer explanations
+- Examination history
+- Student performance reports
+- Identification of learning strengths and weaknesses
+- Customizable passing thresholds
+
+---
+
+## 10. Certification System
+
+The certification system is designed to help students **demonstrate successful completion** of educational programs.
+
+### ✨ Planned Capabilities
+
+- Course completion requirements
+- Mandatory course completion
+- Final examination requirements
+- Instructor-defined passing thresholds
+- Certificate generation after successful completion
+- Unique certificate identification
+- Online certificate verification
+- Downloadable certificates
+- Shareable certificates
+- Custom certificate templates for institutions and instructors
+
+---
+
+## 11. Knowledge Map
+
+The **Knowledge Map** is designed to visualize the structure of knowledge within a subject or professional discipline.
+
+### ✨ Planned Capabilities
+
+- Visual representation of subject structures
+- Connections between educational concepts
+- Identification of prerequisite topics
+- Completed topic tracking
+- Identification of topics requiring further practice
+- Connections to relevant books and learning resources
+- Connections to videos and courses
+- Visualization of progress within a specialized field
+
+---
+
+## 12. Adaptive Learning
+
+The adaptive learning system aims to make educational paths **more relevant to each learner's knowledge and performance**.
+
+### ✨ Planned Capabilities
+
+- Initial knowledge-level assessment
+- Analysis of exercise and examination results
+- Identification of knowledge gaps
+- Recommendation of supplementary resources
+- Personalized exercise recommendations
+- Learning-path adjustments based on performance
+- Recognition of mastered topics
+- Reduction of unnecessary repetition
+- Suggestions for the next learning stage
+- Personalized paths toward educational goals
+
+---
+
+## 13. Smart Subtitles & Translation
+
+> 🌍 **Language should not be a barrier** to accessing educational knowledge.
+
+ONYX MASTER plans to incorporate intelligent subtitle and translation capabilities to support international learning.
+
+### ✨ Planned Capabilities
+
+- Automatic video subtitle generation
+- Subtitle translation into multiple languages
+- Simultaneous display of original and translated text
+- Search within video transcripts
+- Jumping to the exact timestamp of a sentence
+- Preservation of technical terminology
+- Translation of educational books
+- Multilingual educational content
+- Future expansion into automated dubbing and course localization
+
+---
+
+## 14. Project-Based Learning
+
+ONYX MASTER is designed to support **practical learning through real projects** and instructor feedback.
+
+### ✨ Planned Capabilities
+
+- Instructor-created projects
+- Project stages and deadlines
+- Project instructions and guidelines
+- File and document submissions
+- Multiple project versions
+- Instructor review and evaluation
+- Step-by-step feedback
+- Revision and resubmission
+- Showcase of outstanding projects
+- Student educational portfolios
+- Connections between projects and acquired skills
+
+---
+
+# 🏢 Education Business Ecosystem
+
+## 15. Educational Marketplace
+
+The Educational Marketplace is designed to connect **students, instructors, publishers, and educational institutions** through a shared commercial environment.
+
+### 👤 For Students & Buyers
+
+- Search for educational courses and books
+- Subject-based product categories
+- Filters by topic, level, price, and instructor
+- Detailed course and product pages
+- Free previews
+- Purchase educational courses and resources
+- Product ratings and reviews
+- Purchase history
+- Access management for purchased products
+
+### 👨‍🏫 For Instructors & Sellers
+
+- Dedicated educational storefronts
+- Course and book publishing
+- Product pricing
+- Discount and coupon management
+- Product administration
+- Sales statistics
+- Revenue reporting
+- Order management
+- Revenue-sharing mechanisms
+- Views and sales analytics
+
+### 🛡️ Marketplace Administration
+
+- Seller approval and management
+- Published content review
+- Platform commission management
+- Payment and settlement management
+- Customer complaint handling
+- General promotional campaigns
+- Seller ranking and performance monitoring
+
+---
+
+## 16. ONYX INSTITUTE – Education Management System
+
+**ONYX INSTITUTE** is the institutional management concept within the ONYX MASTER ecosystem. It provides educational institutions, private academies, and independent instructors with tools to manage their educational and commercial operations.
+
+<details open>
+<summary><b>16.1 · Institution Management</b></summary>
+
+- Dedicated academy profiles
+- Institution name, logo, and information
+- Educational programs and services
+- Branch and unit management
+- Administrator and staff accounts
+- User roles and permissions
+- **Student information management**
+  - Individual student records
+  - Enrollment and payment history
+  - Student status management
+
+</details>
+
+<details open>
+<summary><b>16.2 · Online Class Management</b></summary>
+
+- Creation of online classes
+- Instructor and student assignment
+- Class scheduling
+- Class capacity management
+- Recurring sessions
+- Class access links
+- **Live online classes**
+  - Interactive whiteboards
+  - Screen sharing
+  - File sharing during classes
+  - Session recording, subject to infrastructure support
+- Attendance management
+- Session reports
+- Cancelled and replacement class management
+
+</details>
+
+<details open>
+<summary><b>16.3 · Course Management</b></summary>
+
+- Creation of institutional courses
+- Chapters and curriculum management
+- Educational video uploads
+- Books and PDF resources
+- Learning material management
+- Assignments and exercises
+- Examination design
+- Final examination configuration
+- Passing requirements
+- Custom certificate templates
+- Course version management
+- Free and paid course publication
+
+</details>
+
+<details open>
+<summary><b>16.4 · Educational Resource Management</b></summary>
+
+- Dedicated institutional libraries
+- Educational files and documents
+- Resource categorization
+- Resource-to-course connections
+- Resource-to-class connections
+- Student access permissions
+- Free and paid resources
+- Downloadable file management
+- Educational content archives
+
+</details>
+
+<details open>
+<summary><b>16.5 · Financial Management & Accounting</b></summary>
+
+**Revenue Management**
+- Course sales revenue
+- Online class revenue
+- Student enrollment revenue
+- Book and resource sales
+- Subscription revenue
+- External revenue records
+
+**Expense Management**
+- Instructor salaries
+- Employee expenses
+- Advertising expenses
+- Infrastructure and service costs
+- Operational expenses
+- Miscellaneous expenses
+
+**Financial Reporting**
+- Daily, monthly, and annual reports
+- Revenue and expense reports
+- Profit and loss calculations
+- Account balances
+- Student outstanding payments
+- Completed payment records
+- Instructor revenue shares
+- Settlement reports
+- Financial report exports
+
+</details>
+
+<details open>
+<summary><b>16.6 · Sales & Enrollment Management</b></summary>
+
+- Course sales
+- Online class ticket sales
+- Direct student registration
+- Group enrollment
+- Institution-specific discount codes
+- Sales campaigns
+- Course pricing
+- Installment payment support, subject to payment provider integration
+- Order management
+- Refund management
+- Invoice generation
+- Prospective student management
+
+</details>
+
+<details open>
+<summary><b>16.7 · Instructor & Staff Management</b></summary>
+
+- Dedicated instructor profiles
+- Course and class assignments
+- Instructor contract management
+- Fixed or percentage-based compensation
+- Instructor revenue calculations
+- Teaching-hour records
+- Instructor performance reports
+- Administrative staff management
+- User access permissions
+
+</details>
+
+<details open>
+<summary><b>16.8 · White-Label Institute Portal</b></summary>
+
+Each educational institution is intended to have the ability to present its **own branded educational environment**.
+
+**Planned Capabilities**
+- Custom logo and visual identity
+- Dedicated academy introduction page
+- Course catalog
+- Instructor profiles
+- Student registration pages
+- Educational storefront
+- Student dashboard
+- Instructor dashboard
+- Custom web address, where supported
+- Homepage content management
+
+> This allows institutions to build a **recognizable digital presence** while using the shared ONYX MASTER infrastructure.
+
+</details>
+
+---
+
+## 17. Free & Pro Models
+
+ONYX MASTER is designed around a combination of **free, advertising-supported access** and **premium services**.
+
+| 🆓 Free Version | 💎 Pro Version |
+|:---|:---|
+| Advertising-supported experience | Ad-free experience |
+| Access to selected free videos | Premium learning experience |
+| In-app book reading | Advertisement-free reading |
+| Access to free educational content | Access to additional professional features |
+| Selected free learning tools | Free access to examinations |
+
+> [!NOTE]
+> The exact feature allocation and subscription structure may evolve during development and regional market adaptation.
+
+---
+
+## 18. Supported Educational Fields
+
+ONYX MASTER is **not restricted to one subject** or professional category.
+
+| 🎯 Field | 📚 Examples |
+|:---|:---|
+| Programming & Software Development | Python, C#, JavaScript |
+| Digital Graphics | Adobe Photoshop, image editing |
+| 3D Design & Animation | Blender, modeling, animation |
 | Web Development | WordPress, HTML, CSS |
-| Languages | Language Learning and Educational Resources |
-| Technical Education | Practical and Technical Skills |
-| Vocational Education | Professional and Career-Oriented Training |
-| Creative Education | Fashion, Clothing and Creative Design |
-| Professional Skills | Practical and Industry-Oriented Learning |
+| Languages | Foreign language learning |
+| Science & Engineering | Chemistry, physics, mathematics |
+| Technical & Vocational Training | Practical and professional skills |
+| Fashion & Creative Arts | Clothing design, visual arts |
+| Academic Education | University-level and applied subjects |
+| Professional Skills | Specialized industry-related training |
 
-The educational library will expand progressively as new books, courses, and learning programs are developed.
-
-### A Connected Education Ecosystem
-
-ONYX MASTER is intended to connect four major groups:
-
-- **Students:** Access learning materials, books, courses, and educational services.
-- **Instructors:** Publish educational content and offer courses.
-- **Educational Institutions:** Manage educational activities and reach new audiences.
-- **Regional Partners:** Build and manage the local education market and its commercial network.
+> Additional disciplines and educational programs can be introduced as the publishing and instructor network expands.
 
 ---
 
-# 📚 Educational Programs & Publishing
+## 19. Internationalization & Localization
 
-Educational publishing is one of the core foundations of ONYX MASTER.
+**International expansion is an important part of the ONYX MASTER strategy.**
 
-Our publishing program combines structured educational books with video learning and practical exercises.
+### ✨ Planned Capabilities
 
-### Initial Educational Library
+- Multilingual platform development
+- Educational content translation
+- Book and course localization
+- Support for regional educational markets
+- International instructor participation
+- Local and international course distribution
+- Regional educational product sales
+- Partnerships with local institutions
+- Localized educational business operations
 
-| Subject | Educational Content |
-|---|---|
-| Blender | 3D Modeling and Complete Blender Education |
-| Adobe Photoshop | Image Editing and Digital Graphics |
-| Python | Programming Fundamentals and Development |
-| C# | Programming and Software Development |
-| JavaScript | Programming and Web Development |
-| WordPress | Website Creation and Management |
-| HTML & CSS | Website Structure and Styling |
-
-Additional educational books and programs across other disciplines are planned.
-
-### The Five-Volume Educational Book Series
-
-The current publishing program includes a planned five-volume educational series, developed and released progressively.
-
-The books are designed to complement video lessons and provide a structured learning experience.
-
-### Book Distribution Model
-
-- In-app reading through the ONYX MASTER application.
-- Free, advertising-supported reading inside the application.
-- Paid book editions for access outside the application.
-- Multilingual reading and translation capabilities.
-- Regional publishing and distribution through exclusive partners.
-
-### Russian-Language Publishing
-
-ETK Software will handle the preparation of Russian-language editions, including:
-
-1. Translation of the original educational content.
-2. Localization for Russian-speaking audiences.
-3. Human editorial review.
-4. Preparation of the final publishing edition.
-
-The regional partner will not need to independently translate the original books or finance the translation process.
-
-The approved Russian-language editions will be commercially assigned to the regional partner under the agreed intellectual property and publishing agreement.
+> ETK Software will coordinate the preparation and translation of its **original educational publications** for agreed regional markets.
 
 ---
 
-# 💻 Platform Capabilities
+## 20. Platform Availability
 
-ONYX MASTER is being designed as more than an electronic book reader.
+| 🖥️ Platform | 📦 Planned Availability |
+|:---|:---|
+| Windows | Desktop application |
+| Linux | Desktop application |
+| Web / WebGL | Web-based experience |
 
-Its purpose is to provide an integrated environment for learning, publishing, teaching, and managing educational activities.
-
-### Core Learning Features
-
-| Feature | Purpose |
-|---|---|
-| Video Education | Access educational video lessons |
-| Digital Book Reader | Read educational books inside the application |
-| Multilingual Learning | Support international educational access |
-| Book Translation | Translate educational book content |
-| Chapter-Based Learning | Follow structured educational chapters |
-| Exercises & Tests | Practice and evaluate learning progress |
-| Certificates | Certificate functionality following examinations |
-| Free Learning Access | Access selected content through an advertising-supported model |
-
-### Institutional & Business Capabilities
-
-The broader platform vision includes:
-
-- Educational institution and student management.
-- Instructor and educational program management.
-- Online classes and educational sessions.
-- Recorded course publishing and sales.
-- Educational content distribution.
-- Regional educational networks.
-- Promotional opportunities for courses and institutions.
-- Digital publishing and educational commerce.
-
-The exact availability of institutional and management features will be defined through the regional beta and product release plan.
-
-### Multilingual Infrastructure
-
-International accessibility is a central part of the project.
-
-The platform is designed to support:
-
-- Multilingual educational materials.
-- Book translation capabilities.
-- Localized educational content.
-- International video learning through YouTube's translation capabilities.
-- Future regional language expansion.
+> [!NOTE]
+> These are **planned platform targets**. Availability will depend on development phases and release readiness.
 
 ---
 
-# 💎 Free, Pro & Paid Content Model
+# 💼 Business & Partnership Opportunity
 
-ONYX MASTER combines accessible educational resources with optional paid products.
+## 21. Business & Revenue Models
 
-### Free Access
+ONYX MASTER is designed to support **multiple independent revenue streams**.
 
-The planned free experience includes:
+| 💰 Revenue Channel | Description |
+|:---|:---|
+| 📚 Educational book sales | Direct book revenue |
+| 📢 Advertising revenue | From the free version |
+| 💎 Pro subscriptions | Premium feature access |
+| 🎬 Recorded course sales | Course purchases |
+| 🎥 Paid online classes | Live class tickets |
+| 📦 Educational resource sales | Downloadable materials |
+| 🛒 Marketplace commissions | Platform fees |
+| 🏫 Institutional management services | SaaS for institutions |
+| 🏷️ White-label educational portals | Branded portals |
+| 🤝 Revenue-sharing partnerships | With instructors and institutions |
+| ⚙️ Educational infrastructure services | For organizations |
 
-- Free educational video content.
-- In-app book reading supported by advertising.
-- Educational learning resources.
-- Book translation capabilities.
-- Learning exercises and chapter tests.
-
-### Pro Access
-
-The planned Pro experience includes:
-
-- An ad-free application experience.
-- Uninterrupted in-app learning.
-- Access to premium examination features.
-
-### Paid Educational Books
-
-Paid editions provide access to purchased books outside the application, while in-app reading remains available through the free advertising-supported model.
-
-This structure is intended to make educational access more affordable while creating sustainable commercial opportunities.
+> This **multi-channel model** allows different participants to generate revenue according to their role in the ecosystem.
 
 ---
 
-# 🤝 The Exclusive Regional Partnership
+## 22. Regional Partnership Opportunity
 
-## One Regional Leader. One Exclusive Partnership.
+> ### 🌍 Become the Exclusive ONYX MASTER Education Partner in Your Region
+> **Build and lead a regional digital education business — without developing the technology yourself.**
 
-We are offering a founding regional partnership for the Russian-speaking market.
+ETK Software is seeking **established educational institutions, training centers, educational publishers, and EdTech businesses** interested in becoming **founding regional partners**.
 
-The selected partner will receive exclusive contractual rights within an agreed geographical territory.
+The initial partnership opportunity focuses on the **Russian-speaking market**, with the possibility of defining the exact participating countries and territories in the partnership agreement.
 
-### What the Regional Partner Receives
+### 🎁 What the Regional Partner Receives
 
-- Exclusive regional commercial rights.
-- Rights to publish, distribute, and commercialize approved Russian-language educational editions.
-- Regional business development and management rights.
-- The ability to introduce educational institutions and instructors.
-- The ability to establish a regional educational network.
-- Participation in agreed general platform revenue.
-- The opportunity to develop local educational services using ONYX MASTER.
+The selected partner can receive **exclusive contractual rights** within the agreed territory to:
 
-### Territorial Exclusivity
+- ✅ Commercially operate and develop ONYX MASTER in the region
+- ✅ Publish, distribute, and commercialize approved Russian-language educational books
+- ✅ Build a regional network of educational institutions
+- ✅ Introduce local instructors and content creators
+- ✅ Develop local educational programs and services
+- ✅ Manage regional market development
+- ✅ Promote courses and educational products
+- ✅ Build a localized digital education business
 
-The regional partner will be the exclusive ONYX MASTER commercial partner within the territory defined in the agreement.
+> [!IMPORTANT]
+> **Regional exclusivity:** While the agreement remains active and its contractual performance requirements are met, ETK Software will **not appoint a competing regional partner** within the agreed exclusive territory.
 
-ETK Software will not appoint another competing regional partner within that agreed territory while:
+The exact territory, duration, performance requirements, renewal conditions, and termination provisions will be defined in the **partnership agreement**.
 
-- The partnership agreement remains active.
-- The partner meets the agreed contractual obligations.
-- The agreed regional development and performance requirements are fulfilled.
+### 🏢 Your Own Education Business on the Platform
 
-Exclusivity, territory, duration, performance requirements, and renewal conditions will be explicitly defined in the partnership agreement.
+The regional partner is **not limited to selling books**. The partner can also:
 
-### Regional Expansion
+- Organize and host online classes
+- Publish and sell recorded courses
+- Manage students and instructors
+- Introduce independent educators and institutions
+- Build an educational network
+- Promote its own courses through in-platform advertising and recommendations
+- Develop complementary educational services
 
-The initial opportunity focuses on Russian-speaking markets and territories.
+> Other institutions joining the platform can create additional opportunities. Their audiences may discover the regional partner's complementary courses through in-app promotions, while the partner receives its agreed share of **general platform revenue**.
 
-The exact countries and geographical scope will be agreed with the selected partner before signing.
+### 📚 Regional Content & Publishing Rights
 
----
+- ETK Software will prepare the **Russian-language editions** of its original educational books — including translation, localization, and human editorial review.
+- The regional partner will **not need to independently translate** the original books or finance the translation process.
+- The partner will receive the agreed **exclusive publishing and commercial rights** to the Russian-language editions within the contracted territory.
 
-# 🏢 Build Your Own Education Business
-
-The regional partnership is designed to give you the opportunity to expand your existing educational business or establish a new digital education operation.
-
-You are not limited to selling ONYX MASTER books.
-
-You can use the ecosystem to develop your own educational services.
-
-### Your Business Opportunities
-
-**1. Organize Your Own Online Classes**
-
-Bring your existing students into the platform and organize educational programs for your local audience.
-
-**2. Sell Your Recorded Courses**
-
-Publish and commercialize recorded courses created by your institution or instructors.
-
-**3. Build an Instructor Network**
-
-Introduce independent instructors and educational professionals to the ecosystem.
-
-**4. Expand Your Educational Institution**
-
-Use ONYX MASTER as an additional digital channel for your existing academy, training center, or educational business.
-
-**5. Promote Your Own Educational Services**
-
-Use available in-platform promotional opportunities to introduce your courses and programs to platform users.
-
-### Benefit from a Growing Ecosystem
-
-Other institutions and instructors joining ONYX MASTER can also create opportunities for your business.
-
-Their audiences may discover complementary courses and educational services through in-platform promotions and recommendations.
-
-You can benefit from the agreed share of general platform revenue while developing your own regional education network.
-
-The objective is to create an ecosystem where participating institutions can grow alongside the platform.
+> Ownership, licensing, distribution, and usage rights will be specified in the **intellectual property agreement**.
 
 ---
 
-# 💰 Partnership & Revenue Model
+## 23. Partnership Revenue Sharing
 
-The partnership includes three independent revenue streams.
+The partnership model is designed around **three separate revenue streams**.
 
-## 1. Educational Book Publishing
+| 💰 Revenue Stream | 🤝 Regional Partner / Content Creator | 🏢 ETK Software |
+|:---|:---:|:---:|
+| 📚 Original educational book sales | **70%** | 30% |
+| 🌐 General platform revenue | **15% – 30%** | Remaining share |
+| 🎓 Partner's own courses | **70% – 85%** | 15% – 30% |
 
-| Party | Revenue Share |
-|---|---:|
-| Regional Partner | **70%** |
-| ETK Software | 30% |
+### 1️⃣ Educational Book Publishing
 
-The regional partner receives 70% of net distributable revenue from the agreed regional sales of ONYX MASTER educational books.
+The regional partner receives **70% of net distributable revenue** from the agreed book sales, while ETK Software receives **30%**.
 
-This provides a direct commercial incentive to develop local publishing, distribution, and sales channels.
+### 2️⃣ General Platform Revenue
 
-## 2. General Platform Revenue
+The regional partner receives **15%–30% of net distributable general platform revenue**, depending on the agreed advertising investment and partnership commitments.
 
-The regional partner receives:
+### 3️⃣ Partner's Own Courses
 
-**15%–30% of net distributable general platform revenue.**
+The instructor, academy, or content creator receives **70%–85% of revenue** generated by their own courses. ETK Software receives the remaining **15%–30% platform share**.
 
-The final percentage depends on the agreed advertising investment and regional development commitments.
+> [!TIP]
+> **These are separate revenue streams.** The regional partner can benefit from **book publishing, overall platform growth, and its own educational business** — simultaneously.
 
-This revenue stream allows the regional partner to benefit from the overall growth of the ONYX MASTER ecosystem, not only from individual book sales.
-
-## 3. Your Own Courses & Educational Programs
-
-Your institution and instructors can independently create and sell their own educational programs.
-
-| Party | Revenue Share |
-|---|---:|
-| Course Creator / Educational Institution | **70%–85%** |
-| ETK Software | 15%–30% |
-
-The exact split depends on the agreed course arrangement.
-
-This is a separate revenue stream from the regional partner's general platform revenue share.
-
-### Revenue Transparency
-
-The partnership agreement will define:
-
-- Net distributable revenue.
-- Payment schedules.
-- Transaction reporting.
-- Refunds and chargebacks.
-- Taxes and payment processing fees.
-- Revenue statements and reporting access.
-
-Net distributable revenue will generally be calculated after applicable transaction fees, taxes, refunds, and chargebacks.
-
-Advertising expenses will not be deducted a second time from revenue if they have already been funded directly by the regional partner.
+> [!NOTE]
+> **Financial transparency:** The partnership agreement will define net distributable revenue, applicable transaction fees, taxes, refunds, reporting, and settlement procedures.
 
 ---
 
-# 📈 Investment & Market Development
+## 24. Roles & Responsibilities
 
-The regional partner is expected to contribute to the initial commercial launch and local market development.
+| 🏢 ETK Software | 🤝 Regional Partner |
+|:---|:---|
+| Platform development | Regional market development |
+| Technical infrastructure | Local marketing campaigns |
+| Software maintenance | Educational institution acquisition |
+| Technical support | Instructor and educator recruitment |
+| Original educational publications | Local educational operations |
+| Russian-language book preparation | Regional content distribution |
+| Translation and editorial review | Local customer support |
+| Beta and product updates | Localization feedback and testing |
+| Technical documentation | Business development |
 
-### Initial Partnership Fee
-
-**$1,000**
-
-This covers the initial regional partnership and licensing arrangement.
-
-### Local Advertising Investment
-
-The proposed advertising investment is:
-
-**$5,000–$10,000 over five months.**
-
-It is not required as a single upfront advertising payment.
-
-| Investment Level | Approximate Monthly Budget | Duration |
-|---|---:|---:|
-| $5,000 | $1,000 | 5 months |
-| $7,500 | $1,500 | 5 months |
-| $10,000 | $2,000 | 5 months |
-
-### How Advertising Works
-
-- The regional partner manages local advertising campaigns.
-- Advertising funds are spent directly on regional marketing activities.
-- The advertising budget is not transferred to ETK Software.
-- Campaigns focus on local student acquisition, educational institutions, instructors, and course sales.
-
-### Early Revenue Opportunities
-
-Revenue generation can potentially begin from the second month, depending on local audience acquisition and commercial activity.
-
-For example, the regional partner can begin introducing its own students and organizing online classes while regional marketing campaigns continue.
-
-**Revenue generation is dependent on actual market execution and is not guaranteed.**
+> The partnership combines **ETK Software's technology and publishing capabilities** with the partner's **local market presence, educational network, and commercial operations**.
 
 ---
 
-# 🧩 Roles & Responsibilities
+## 25. Intellectual Property & Technology
 
-A successful regional partnership requires a clear division of responsibilities.
+The partnership will be supported by **clear intellectual property and technology agreements**.
 
-## ETK Software
+### 🏢 ETK Software Retains Ownership Of
 
-ETK Software is responsible for the technology and original educational infrastructure.
+- The original educational publications
+- The ONYX MASTER software and source code
+- Platform infrastructure and technical systems
+- Core software technologies
+- The original ONYX MASTER brand, unless otherwise agreed
 
-| Responsibility | ETK Software |
-|---|---|
-| Platform Development | ✓ |
-| Technical Infrastructure | ✓ |
-| Maintenance & Improvements | ✓ |
-| Technical Support | ✓ |
-| Original Educational Content | ✓ |
-| Russian Book Translation | ✓ |
-| Localization & Editorial Review | ✓ |
-| Regional Technology Preparation | ✓ |
-| Technical Documentation | ✓ |
+### 🤝 Regional Partner Receives Contractual Rights For
 
-## Regional Partner
+- Exclusive regional commercialization
+- Russian-language educational publication and distribution
+- Regional market operations
+- Local educational business development
+- Agreed rights over translated editions, as defined in the IP agreement
 
-The regional partner is responsible for local business operations and market development.
+> The agreement will clearly distinguish **ownership of original works** from **rights and ownership relating to translated editions**.
 
-| Responsibility | Regional Partner |
-|---|---|
-| Local Marketing | ✓ |
-| Advertising Campaign Management | ✓ |
-| Regional Business Development | ✓ |
-| Educational Institution Acquisition | ✓ |
-| Instructor Network Development | ✓ |
-| Local Market Operations | ✓ |
-| Local Customer Communication | ✓ |
-| Regional Publishing & Distribution | ✓ |
-| Educational Business Development | ✓ |
+### ⚙️ Technical Responsibilities
 
-### Local Presence
+ETK Software remains responsible for **platform development, infrastructure, maintenance, and technical support**.
 
-The ideal partner should have some combination of:
+The partnership agreement will also address:
 
-- Experience in the education sector.
-- An existing educational institution or business.
-- Relationships with instructors and training centers.
-- Knowledge of the local education market.
-- Marketing and business development capabilities.
-- The ability to manage regional commercial operations.
-
-An existing student or customer audience is an advantage.
+- Regional data access
+- Data backups
+- Service-level commitments
+- Technical support responsibilities
+- Data export procedures
+- Rights and procedures following partnership termination
 
 ---
 
-# 🔐 Intellectual Property & Ownership
+## 26. Partnership Development Process
 
-Intellectual property rights will be clearly defined in the regional partnership agreement.
+The cooperation process is designed to allow prospective partners to **evaluate the educational content** before entering into the commercial agreement.
 
-### Original Intellectual Property
+| Step | Phase | Description |
+|:---:|:---|:---|
+| **1** | 📄 Initial Content Review | ETK Software provides a sample from the first educational book for evaluation. |
+| **2** | 📚 Full Volume Evaluation | If the initial sample is approved, the complete first volume can be provided for review. |
+| **3** | 🌐 Russian Localization | ETK Software prepares the Russian-language edition — translation, localization, and human editorial review. |
+| **4** | 🎬 Platform Demonstration | After content review and mutual interest, a video demonstration of the ONYX MASTER platform is provided to qualified candidates. |
+| **5** | 💬 Partnership Discussion | Both parties discuss regional rights, commercial terms, revenue sharing, responsibilities, and the IP agreement. |
+| **6** | ✍️ Agreement & Regional Preparation | Following mutual approval, the regional partnership and relevant IP agreements are finalized. |
+| **7** | 🧪 Beta Testing & Localization | ETK Software prepares the agreed regional beta environment for testing and feedback. |
+| **8** | 🚀 Regional Launch | After testing, required adjustments, and launch preparation, regional marketing and commercial activities begin. |
 
-ETK Software retains ownership of:
-
-- Original educational books and source materials.
-- The ONYX MASTER platform.
-- Software and source code.
-- Platform infrastructure.
-- Core technology and development systems.
-- Original ETK Software brands and intellectual property.
-
-### Russian-Language Editions
-
-The regional partner will receive the agreed ownership and exclusive commercial rights concerning the approved Russian-language translated editions.
-
-The agreement will specifically define:
-
-- Rights to publish and distribute.
-- Rights to commercialize.
-- Permitted editing and localization.
-- Geographical scope.
-- Duration of rights.
-- Rights after termination.
-- Treatment of existing inventory and ongoing customer access.
-
-Ownership of a translated edition does not transfer ownership of the original underlying work or ETK Software's software and technology.
-
-### Partner-Created Courses
-
-Educational content independently created by the regional partner or its instructors remains subject to the creator's ownership rights.
-
-ETK Software receives only the platform and distribution rights agreed for hosting and commercializing that content.
+> **The first step is simple:** evaluate the educational content, understand the opportunity, and then review the platform demonstration.
 
 ---
 
-# 🚀 Development Status & Technology
+# 🏢 About the Developer
 
-## Current Development Stage
+## 27. About ETK Software
 
-ONYX MASTER is currently in **pre-launch development**.
+**ETK Software** is an independent software development company focused on building **software products and digital solutions**.
 
-The project is being prepared for its broader product release and regional expansion.
+The company has experience in developing and distributing commercial software, including **ETK Image Compressor Pro** — a Windows software product available through the **Microsoft Store**.
 
-We are not presenting ONYX MASTER as an already established public platform with an existing regional user base.
+> This existing commercial product demonstrates ETK Software's experience in **developing and delivering software products beyond the concept stage**.
 
-Instead, we are looking for founding partners who want to participate in the preparation, testing, localization, and market introduction of the platform.
+### 🛍️ Existing Commercial Product
 
-### Platform Demonstration
+<div align="center">
 
-A demonstration video showcasing the platform's interface and capabilities is available for qualified partnership candidates.
+**ETK Image Compressor Pro**
 
-The demonstration is shared after the initial educational content review and confirmation of mutual interest.
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-View%20Product-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/)
+[![YouTube](https://img.shields.io/badge/YouTube-ETK%20Software-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@etksoftware)
 
-### Proposed Regional Rollout
+</div>
 
-1. Initial educational content evaluation.
-2. Review of the Russian-language publishing material.
-3. Platform demonstration.
-4. Partnership agreement and regional licensing.
-5. Regional beta preparation.
-6. Partner testing and localization feedback.
-7. Final preparation and official regional launch.
-8. Local marketing and commercial expansion.
-
-The beta and launch schedule will be agreed according to the development and regional preparation plan.
-
-### Planned Application Platforms
-
-| Platform | Release Plan |
-|---|---|
-| Windows | Planned |
-| Linux | Planned |
-| WebGL | Planned |
-
-Platform availability and release scope will be confirmed during the beta preparation process.
+> **ONYX MASTER** is a separate project currently in pre-launch development, built on ETK Software's broader software development experience.
 
 ---
 
-# 🏆 Why ETK Software?
+## 28. Contact & Cooperation
 
-ONYX MASTER is developed by ETK Software, an independent software development company with experience in software engineering and commercial product distribution.
+### 🎯 We Are Interested In Connecting With
 
-Our existing commercial product, **ETK Image Compressor Pro**, is available through the Microsoft Store.
+- 🏫 Established educational institutions
+- 🎓 Private and online academies
+- 🛠️ Vocational and professional training centers
+- 📚 Educational publishers
+- 💻 EdTech companies
+- 🌍 Regional education entrepreneurs
+- 🤝 Businesses with established instructor and student networks
 
-This provides an existing commercial software reference for our development and product distribution experience.
+### 📬 Start a Partnership Discussion
 
-[View ETK Image Compressor Pro on Microsoft Store](https://apps.microsoft.com/detail/9nfrrktwqwcr?hl=en-US&gl=DE)
+If your organization is interested in becoming an **exclusive regional education partner**, you can contact our partnership team:
 
-[Visit ETK Software on YouTube](https://youtube.com/@etksoftware)
+<div align="center">
 
-### Our Approach
+[![Email](https://img.shields.io/badge/Email-etksoftware.partners%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:etksoftware.partners@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@etksoftware-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/etksoftware)
 
-- Technology developed and maintained by our own team.
-- Original educational publishing and content development.
-- Multilingual and international market orientation.
-- A scalable platform vision covering multiple education disciplines.
-- Regional partnerships rather than competing local representatives.
-- Independent revenue opportunities for participating institutions.
-
-We want to build long-term regional businesses, not simply distribute software licenses.
-
----
-
-# 🛣️ How to Become a Partner
-
-We want prospective partners to evaluate the educational content and platform concept before making a commercial commitment.
-
-Our onboarding process is designed to make the opportunity understandable before the partnership agreement is signed.
-
-### Step 1 — Initial Inquiry
-
-Contact ETK Software and introduce your institution, company, or educational business.
-
-Tell us about your local market, existing educational activities, and experience.
-
-### Step 2 — Educational Book Sample
-
-We provide a small sample from the first educational volume for initial evaluation.
-
-There is no payment required for this initial review.
-
-### Step 3 — Complete Book Evaluation
-
-If the sample meets your expectations, we provide the complete first volume for a more detailed review.
-
-### Step 4 — Russian Edition Review
-
-ETK Software prepares the Russian-language edition, including localization and human editorial review.
-
-### Step 5 — Platform Demonstration
-
-After reviewing the educational material and confirming mutual interest, we provide the platform demonstration video to qualified candidates.
-
-### Step 6 — Partnership Discussion
-
-We discuss:
-
-- Regional territory and exclusivity.
-- Publishing and intellectual property rights.
-- Revenue-sharing structure.
-- Initial investment and advertising commitments.
-- Responsibilities and performance requirements.
-- Technical and operational arrangements.
-
-### Step 7 — Agreements & Regional Preparation
-
-After mutual approval, the regional partnership and intellectual property agreements are finalized.
-
-ETK Software begins the agreed regional preparation and beta process.
-
-### Step 8 — Regional Launch
-
-Following testing and preparation, the regional partner begins local market development and commercial operations.
-
----
-
-# ❓ Frequently Asked Questions
-
-### Is ONYX MASTER already publicly launched?
-
-No. ONYX MASTER is currently in pre-launch development. We are seeking founding regional partners to participate in beta testing, localization, and market development before the official release.
-
-### Can we see the application before signing?
-
-Qualified candidates can receive a video demonstration after the initial educational content review and confirmation of mutual interest.
-
-### Do we need to translate the books ourselves?
-
-No. ETK Software handles Russian translation, localization, and human editorial review.
-
-### Will we have exclusive rights in our territory?
-
-Yes. The selected partner receives contractual regional exclusivity within the agreed territory, subject to the partnership's performance and contractual conditions.
-
-### Can we use the platform for our own academy?
-
-Yes. The platform is designed to support educational institutions, instructors, online classes, recorded courses, and educational content distribution.
-
-The availability of specific management features will be confirmed in the beta and release plan.
-
-### Can we earn money beyond book sales?
-
-Yes. The partnership includes three separate revenue opportunities:
-
-1. Educational book publishing.
-2. General platform revenue.
-3. Your own courses and educational programs.
-
-### Does ETK Software pay for local advertising?
-
-No. The regional partner manages and funds the agreed local advertising campaigns directly.
-
-ETK Software provides the platform, original educational materials, technical infrastructure, and agreed technical support.
-
-### Do we need to develop or maintain the software?
-
-No. Platform development, infrastructure, maintenance, and technical support remain ETK Software's responsibility.
-
-### Can other educational institutions join the platform?
-
-Yes. Other institutions and instructors can become part of the wider ecosystem. The regional partner can benefit from the agreed share of general platform revenue and from opportunities to promote complementary educational services.
-
-### Is the partnership only for Russian-speaking countries?
-
-The initial opportunity focuses on Russian-speaking markets and territories. The exact geographical scope will be agreed in the partnership contract.
-
----
-
-# 📩 Contact & Partnership Inquiry
-
-## Become a Founding Regional Partner
-
-We are interested in hearing from:
-
-- Educational institutions and academies.
-- Online education businesses.
-- Educational publishers.
-- EdTech companies.
-- Training centers.
-- Business development partners with strong education-sector connections.
-
-### To Start the Discussion
-
-Please introduce your organization and include:
-
-1. Your company or institution.
-2. Your country and target market.
-3. Your experience in education or digital business.
-4. Your existing educational audience or business network.
-5. Your plans for developing ONYX MASTER in your territory.
-
-**The first step is simply to evaluate our educational content.**
-
-We can begin by sending you a sample of our first educational book. Once you have reviewed the material and confirmed your interest, we can share the platform demonstration and discuss the regional partnership in detail.
+</div>
 
 ---
 
 <div align="center">
 
-### ETK SOFTWARE
+## 🌑 ETK ONYX MASTER
 
-**ONYX MASTER — Education Without Boundaries.**
+### *Building a Connected Ecosystem for the Future of Education.*
 
-Technology by ETK Software · Regional Growth Through Partnership
-
-**Let's build the next generation of digital education together.**
-
-[ETK Software YouTube](https://youtube.com/@etksoftware) · [ETK Image Compressor Pro](https://apps.microsoft.com/detail/9nfrrktwqwcr?hl=en-US&gl=DE)
+**Developed by [ETK Software]()**
 
 </div>
